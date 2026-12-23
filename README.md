@@ -1,4 +1,4 @@
-# Control Tower Application
+# Control Tower Application TEST
 
 Control Tower is an internal monitoring and reporting dashboard built with an ASP.NET Core Web API backend and a lightweight Vanilla JavaScript frontend. It is designed to track factory line production metrics, cycle times, and inspection reports across various lines and stations.
 
